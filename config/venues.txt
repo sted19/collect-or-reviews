@@ -1,0 +1,14 @@
+# Public-review ML conference venues that work well with this collector.
+# These venues expose Official_Review notes publicly on OpenReview.
+
+ICLR.cc/2026/Conference
+ICML.cc/2025/Conference
+NeurIPS.cc/2025/Conference
+
+# Public-review venue, but most official reviews fall before 2025-01-01,
+# so it is commented out for the default 2025-2026 collection window.
+# ICLR.cc/2025/Conference
+
+# Candidate venues I checked but did not include here:
+# - IJCAI 2025: I did not find a corresponding OpenReview conference venue ID.
+# - UAI/AISTATS/COLM 2025: the guessed conference IDs I checked were not valid.

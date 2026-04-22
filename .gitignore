@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+.python-version
+
+openreview_reviews_*.jsonl
+openreview_reviews_*.csv
+openreview_reviews_*_txt/
+*.jsonl
+*.csv
+*_txt/
